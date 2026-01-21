@@ -176,6 +176,65 @@
       </div>
     </div>
 
+	<h4 class="fw-bold mb-4 border-bottom pb-2"><i class="fas fa-microchip me-2"></i>System & Security Implementations</h4>
+    <div class="row g-4 mb-5">
+
+      <div class="col-md-6">
+        <div class="card shadow-sm h-100 border-0 bg-light transition-hover">
+          <div class="card-body">
+            <div class="d-flex align-items-center mb-3">
+              <i class="fas fa-terminal fa-2x text-dark me-3"></i>
+              <h5 class="card-title fw-bold mb-0">Advanced System Programming</h5>
+            </div>
+            <p class="card-text text-secondary mb-3 small">
+              Developed low-level system tools leveraging Linux kernel features and dynamic linker mechanisms.
+            </p>
+            <ul class="list-unstyled small text-muted mb-4">
+              <li class="mb-2">
+                <i class="fas fa-bug text-primary me-2"></i>
+                <strong>x86_64 Debugger:</strong> Built a <code>ptrace</code>-based debugger supporting software breakpoints and <strong>time-travel (state restoration)</strong>.
+              </li>
+              <li class="mb-1">
+                <i class="fas fa-shield-alt text-success me-2"></i>
+                <strong>Secure Sandbox:</strong> Implemented API hooking via <strong>GOT hijacking</strong> and <code>LD_PRELOAD</code> to monitor runtime behavior.
+              </li>
+            </ul>
+            <a href="https://github.com/z0n6/UP23" target="_blank" class="btn btn-sm btn-outline-dark">
+              View Code
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-md-6">
+        <div class="card shadow-sm h-100 border-0 bg-light transition-hover">
+          <div class="card-body">
+            <div class="d-flex align-items-center mb-3">
+              <i class="fas fa-user-secret fa-2x text-danger me-3"></i>
+              <h5 class="card-title fw-bold mb-0">MITM Pharming Attack</h5>
+            </div>
+            <p class="card-text text-secondary mb-3 small">
+              A full-chain Man-in-the-Middle attack suite leveraging <strong>ARP Spoofing</strong> and <strong>DNS Hijacking</strong>.
+            </p>
+            <ul class="list-unstyled small text-muted mb-4">
+              <li class="mb-2">
+                <i class="fas fa-network-wired text-danger me-2"></i>
+                <strong>Traffic Interception:</strong> Implemented bidirectional ARP poisoning with <code>scapy</code> to hijack local network traffic.
+              </li>
+              <li class="mb-1">
+                <i class="fas fa-skull text-danger me-2"></i>
+                <strong>DNS Pharming:</strong> Utilized <code>NetfilterQueue</code> and <code>iptables</code> to intercept and falsify DNS responses, redirecting traffic to malicious servers.
+              </li>
+            </ul>
+            <a href="https://github.com/z0n6/MITM_Pharming_Attack" target="_blank" class="btn btn-sm btn-outline-danger">
+              View Code
+            </a>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+
     <h4 class="fw-bold mb-4 border-bottom pb-2"><i class="fas fa-code-branch me-2"></i>Engineering Projects</h4>
     <div class="row g-4 mb-5">
       <div class="col-md-6">
