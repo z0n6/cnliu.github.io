@@ -28,6 +28,16 @@
     .badge-skill { font-size: 0.9em; padding: 0.5em 0.8em; margin: 3px; font-weight: 500; }
     .card { transition: transform 0.2s; }
     .card:hover { transform: translateY(-5px); }
+
+	.transition-hover {
+	  transition: all 0.3s ease-in-out;
+	  cursor: pointer;
+	}
+
+	.transition-hover:hover {
+	  transform: translateY(-5px);
+	  box-shadow: 0 1rem 3rem rgba(0,0,0,.175) !important;
+	}
   </style>
 </head>
 <body>
@@ -210,7 +220,7 @@
             </p>
           </div>
           <div class="col-md-3 text-md-end mt-3 mt-md-0">
-            <a href="https://dl.acm.org/doi/10.1145/3711100" target="_blank" class="btn btn-outline-primary w-100">
+            <a href="https://dl.acm.org/doi/10.1145/3711100" target="_blank" class="btn btn-outline-primary w-100 stretched-link">
               <i class="fas fa-book-open me-1"></i> Read Paper
             </a>
           </div>
@@ -220,10 +230,10 @@
 
 	<h4 class="fw-bold mb-4 border-bottom pb-2"><i class="fas fa-microchip me-2"></i>System & Security Implementations</h4>
     <div class="row g-4 mb-5">
-
+      
       <div class="col-md-6">
         <div class="card shadow-sm h-100 border-0 bg-light transition-hover">
-          <div class="card-body">
+          <div class="card-body d-flex flex-column">
             <div class="d-flex align-items-center mb-3">
               <i class="fas fa-terminal fa-2x text-dark me-3"></i>
               <h5 class="card-title fw-bold mb-0">Advanced System Programming</h5>
@@ -241,7 +251,7 @@
                 <strong>Secure Sandbox:</strong> Implemented API hooking via <strong>GOT hijacking</strong> and <code>LD_PRELOAD</code> to monitor runtime behavior.
               </li>
             </ul>
-            <a href="https://github.com/z0n6/UP23" target="_blank" class="btn btn-sm btn-outline-dark">
+            <a href="https://github.com/z0n6/UP23" target="_blank" class="btn btn-sm btn-outline-dark mt-auto stretched-link">
               View Code
             </a>
           </div>
@@ -250,7 +260,7 @@
       
       <div class="col-md-6">
         <div class="card shadow-sm h-100 border-0 bg-light transition-hover">
-          <div class="card-body">
+          <div class="card-body d-flex flex-column">
             <div class="d-flex align-items-center mb-3">
               <i class="fas fa-user-secret fa-2x text-danger me-3"></i>
               <h5 class="card-title fw-bold mb-0">MITM Pharming Attack</h5>
@@ -268,45 +278,48 @@
                 <strong>DNS Pharming:</strong> Utilized <code>NetfilterQueue</code> and <code>iptables</code> to intercept and falsify DNS responses, redirecting traffic to malicious servers.
               </li>
             </ul>
-            <a href="https://github.com/z0n6/MITM_Pharming_Attack" target="_blank" class="btn btn-sm btn-outline-danger">
+            <a href="https://github.com/z0n6/MITM_Pharming_Attack" target="_blank" class="btn btn-sm btn-outline-danger mt-auto stretched-link">
               View Code
             </a>
           </div>
         </div>
       </div>
-      
+
     </div>
 
-    <h4 class="fw-bold mb-4 border-bottom pb-2"><i class="fas fa-code-branch me-2"></i>Engineering Projects</h4>
+	<h4 class="fw-bold mb-4 border-bottom pb-2"><i class="fas fa-code-branch me-2"></i>Engineering Projects</h4>
     <div class="row g-4 mb-5">
+      
       <div class="col-md-6">
-        <div class="card shadow-sm h-100 transition-hover">
+        <div class="card shadow-sm h-100 border-0 transition-hover position-relative">
           <div class="card-body d-flex flex-column">
-            <h5 class="card-title fw-bold">WordMaster Web</h5>
+            <h5 class="card-title fw-bold"><i class="fas fa-gamepad me-2"></i>WordMaster Web</h5>
             <p class="card-text text-muted mb-4">
               A web-based word game focusing on clean frontend logic.
               <br>
               <span class="tech-font text-primary small">> Implemented CI/CD via GitHub Actions to automatically update the daily vocabulary database.</span>
             </p>
-            <div class="mt-auto">
-              <a href="https://z0n6.github.io/wordmaster-web" target="_blank" class="btn btn-outline-dark btn-sm">View Project</a>
-            </div>
+            <a href="https://z0n6.github.io/wordmaster-web" target="_blank" 
+               class="btn btn-sm btn-outline-dark mt-auto stretched-link">
+               View Project
+            </a>
           </div>
         </div>
       </div>
       
       <div class="col-md-6">
         <div class="card shadow-sm h-100 border-dashed" style="border-style: dashed !important; border-color: #ccc; background-color: #fafafa;">
-          <div class="card-body d-flex flex-column justify-content-center text-center">
+          <div class="card-body d-flex flex-column justify-content-center text-center opacity-75">
             <h5 class="card-title fw-bold text-muted"><i class="fas fa-robot me-2"></i>Podcast AI Automation</h5>
             <p class="card-text text-muted mt-2 small">
-              Automated workflow using <strong>OpenAI Whisper</strong> on <strong>Google Colab T4 GPUs</strong>. 
+              Automated workflow using <strong>Faster Whisper</strong> on <strong>Google Colab T4 GPUs</strong>. 
               Solves CUDA OOM issues to transcribe audio into structured docs.
             </p>
-            <span class="badge bg-secondary align-self-center mt-2">Coming Soon</span>
+            <span class="badge bg-secondary align-self-center mt-3">Coming Soon</span>
           </div>
         </div>
       </div>
+      
     </div>
 
     <h4 class="fw-bold mb-4 border-bottom pb-2"><i class="fas fa-certificate me-2"></i>Continuous Learning</h4>
@@ -323,7 +336,7 @@
             </p>
           </div>
           <div class="ms-3">
-             <a href="https://learn.microsoft.com/en-us/users/chungenliu/transcript/deexyswmrprj325" target="_blank" class="btn btn-dark">
+             <a href="https://learn.microsoft.com/en-us/users/chungenliu/transcript/deexyswmrprj325" target="_blank" class="btn btn-dark stretched-link">
                View Profile
              </a>
           </div>
