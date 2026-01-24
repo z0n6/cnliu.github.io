@@ -47,5 +47,12 @@ Feel free to reach out for tech discussions or collaborations!
 - **Email**: liuchungen86@gmail.com
 - **GitHub**: [@z0n6](https://github.com/z0n6)
 
+## 📄 License
+
+This repository uses a dual-license approach:
+
+* **Source Code**: The HTML, CSS, and JavaScript code that forms the structure and styling of this website is open-sourced under the [MIT License](LICENSE). You are free to use it as a template for your own portfolio.
+* **Content**: All text content, project descriptions, resume details, and images are the exclusive property of Chung En Liu. **All rights reserved.** You may not reuse, adapt, or redistribute the content of this website for your own purposes.
+
 ---
 *© 2026 Chung En Liu. All rights reserved.*
