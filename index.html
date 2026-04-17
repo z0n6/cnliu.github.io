@@ -48,7 +48,7 @@
     <h1 class="fw-bold display-4">
       <span id="typed"></span><span class="cursor">|</span>
     </h1>
-    <p class="lead mt-4 text-light opacity-75">> System Automation | AI Workflow | Backend Engineering</p>
+    <p class="lead mt-4 text-light opacity-75">> AI Infrastructure | LLM Fine-tuning &amp; Inference | Linux Systems</p>
     <div class="mt-5">
       <a href="#portfolio" class="btn btn-outline-light rounded-pill px-4">View Work</a>
     </div>
@@ -112,20 +112,22 @@
             </div>
             
             <p class="card-text text-secondary mt-3">
-              Selected for an intensive <strong>600+ hour</strong> industry-oriented training program focusing on AI infrastructure from Cloud to Edge.
+              Selected for an intensive <strong>600+ hour</strong> program covering AI infrastructure from Cloud to Edge, with hands-on labs on LLM fine-tuning, quantization, RAG, and inference deployment.
             </p>
 
             <div class="row mt-3">
               <div class="col-md-6">
                 <ul class="list-unstyled small text-muted">
-                  <li class="mb-2"><i class="fas fa-angle-right text-success me-2"></i><strong>Cloud-Core-Edge Architecture:</strong> System-level AI deployment strategies.</li>
-                  <li class="mb-2"><i class="fas fa-angle-right text-success me-2"></i><strong>Generative AI Projects:</strong> Implementation of RAG & LLM applications.</li>
+                  <li class="mb-2"><i class="fas fa-angle-right text-success me-2"></i><strong>LLM Fine-tuning:</strong> LoRA on Phison <strong>aiDAPTIV+</strong> (Qwen2.5-3B).</li>
+                  <li class="mb-2"><i class="fas fa-angle-right text-success me-2"></i><strong>Model Quantization:</strong> INT8 / AWQ / GGUF workflows.</li>
+                  <li class="mb-2"><i class="fas fa-angle-right text-success me-2"></i><strong>RAG Systems:</strong> Vector RAG &amp; Graph RAG construction.</li>
                 </ul>
               </div>
               <div class="col-md-6">
                 <ul class="list-unstyled small text-muted">
-                  <li class="mb-2"><i class="fas fa-angle-right text-success me-2"></i><strong>Inference Acceleration:</strong> Optimization for NPU/GPU hardware.</li>
-                  <li class="mb-2"><i class="fas fa-angle-right text-success me-2"></i><strong>Microsoft AI-900:</strong> Certification preparation included.</li>
+                  <li class="mb-2"><i class="fas fa-angle-right text-success me-2"></i><strong>Inference Deployment:</strong> vLLM with PagedAttention, OpenAI-compatible API.</li>
+                  <li class="mb-2"><i class="fas fa-angle-right text-success me-2"></i><strong>Cloud-Core-Edge:</strong> NPU/GPU inference acceleration.</li>
+                  <li class="mb-2"><i class="fas fa-angle-right text-success me-2"></i><strong>Microsoft AI-900:</strong> Certified.</li>
                 </ul>
               </div>
             </div>
@@ -189,15 +191,19 @@
             <div class="mb-3 text-dark">
               <i class="fas fa-code fa-3x"></i>
             </div>
-            <h5 class="card-title fw-bold mb-3">AI & Development</h5>
-            <p class="text-muted small mb-3">Automating logic with modern tools.</p>
+            <h5 class="card-title fw-bold mb-3">AI / ML & Development</h5>
+            <p class="text-muted small mb-3">From fine-tuning to inference deployment.</p>
             <div class="d-flex flex-wrap justify-content-center tech-font">
               <span class="badge bg-success badge-skill">Python</span>
               <span class="badge bg-secondary badge-skill">C / C++</span>
               <span class="badge bg-warning text-dark badge-skill">JavaScript</span>
+              <span class="badge bg-danger badge-skill">PyTorch</span>
+              <span class="badge bg-primary badge-skill">vLLM</span>
+              <span class="badge bg-info text-dark badge-skill">LoRA</span>
+              <span class="badge bg-info text-dark badge-skill">Quantization</span>
+              <span class="badge bg-success badge-skill">RAG</span>
               <span class="badge bg-dark badge-skill">Ollama</span>
-              <span class="badge bg-secondary badge-skill">Whisper</span>
-              <span class="badge bg-dark badge-skill">OpenCode</span>
+              <span class="badge bg-secondary badge-skill">Faster-Whisper</span>
             </div>
           </div>
         </div>
@@ -238,19 +244,23 @@
           <div class="card-body d-flex flex-column">
             <div class="d-flex align-items-center mb-3">
               <i class="fas fa-terminal fa-2x text-dark me-3"></i>
-              <h5 class="card-title fw-bold mb-0">Advanced System Programming</h5>
+              <h5 class="card-title fw-bold mb-0">Linux Systems Programming Suite</h5>
             </div>
             <p class="card-text text-secondary mb-3 small">
-              Developed low-level system tools leveraging Linux kernel features and dynamic linker mechanisms.
+              Low-level system implementations from kernel space to user space, built across NYCU's UNIX Programming course.
             </p>
             <ul class="list-unstyled small text-muted mb-4">
               <li class="mb-2">
+                <i class="fas fa-microchip text-warning me-2"></i>
+                <strong>Linux Kernel Module:</strong> 8 character devices with <code>mmap</code>-based shared memory, <code>ioctl</code> resizing, and <code>/proc/seq_file</code> introspection (validated under qemu).
+              </li>
+              <li class="mb-2">
                 <i class="fas fa-bug text-primary me-2"></i>
-                <strong>x86_64 Debugger:</strong> Built a <code>ptrace</code>-based debugger supporting software breakpoints and <strong>time-travel (state restoration)</strong>.
+                <strong>Instruction-Level Debugger:</strong> <code>ptrace</code> + capstone, software breakpoints, and <strong>time-travel state restoration</strong>.
               </li>
               <li class="mb-1">
                 <i class="fas fa-shield-alt text-success me-2"></i>
-                <strong>Secure Sandbox:</strong> Implemented API hooking via <strong>GOT hijacking</strong> and <code>LD_PRELOAD</code> to monitor runtime behavior.
+                <strong>Security Sandbox:</strong> <strong>GOT hijacking</strong> via <code>LD_PRELOAD</code>; additional labs in ROP, seccomp, and x86-64 assembly.
               </li>
             </ul>
             <a href="https://github.com/z0n6/UP23" target="_blank" class="btn btn-sm btn-outline-dark mt-auto stretched-link">
@@ -289,9 +299,33 @@
 
     </div>
 
-	<h4 class="fw-bold mb-4 border-bottom pb-2"><i class="fas fa-code-branch me-2"></i>Engineering Projects</h4>
+	<h4 class="fw-bold mb-4 border-bottom pb-2"><i class="fas fa-code-branch me-2"></i>AI &amp; Engineering Projects</h4>
     <div class="row g-4 mb-5">
-      
+
+      <div class="col-md-6">
+        <div class="card shadow-sm h-100 border-0 transition-hover border-start border-4 border-success">
+          <div class="card-body d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <h5 class="card-title fw-bold m-0"><i class="fas fa-microchip text-success me-2"></i>LLM Fine-tuning &amp; Deployment on aiDAPTIV+</h5>
+              <span class="badge bg-success">2026</span>
+            </div>
+            <p class="card-text text-muted mb-3 small">
+              Fine-tuned <strong>Qwen2.5-3B-Instruct</strong> via <strong>LoRA</strong> on Phison's <strong>aiDAPTIV+</strong> platform (SSD-extended GPU memory architecture for cost-efficient LLM customization).
+              Deployed with <strong>vLLM</strong> as an OpenAI-compatible inference server using PagedAttention for high-throughput concurrent serving.
+              <br><br>
+              <span class="tech-font text-success small">> End-to-end benchmarking on TTFT, throughput, and concurrency.</span>
+            </p>
+            <div class="d-flex flex-wrap gap-1 mb-3 tech-font">
+              <span class="badge bg-secondary">Qwen2.5-3B</span>
+              <span class="badge bg-secondary">vLLM</span>
+              <span class="badge bg-secondary">LoRA</span>
+              <span class="badge bg-secondary">PyTorch</span>
+              <span class="badge bg-secondary">aiDAPTIV+</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <div class="col-md-6">
         <div class="card shadow-sm h-100 border-0 transition-hover">
           <div class="card-body d-flex flex-column">
@@ -300,10 +334,10 @@
               <span class="badge bg-primary">Live</span>
             </div>
             <p class="card-text text-muted mb-4 small">
-              Cloud-based transcription tool leveraging <strong>Faster-Whisper</strong> on Google Colab T4 GPUs. 
-              Features decoupled architecture for instant multi-format exports (SRT/VTT/DOCX) without redundant computation.
+              Cloud-based transcription tool running <strong>Faster-Whisper large-v2</strong> on Google Colab T4 GPUs, achieving <strong>~6× real-time</strong> processing (50-min podcast in 7-9 min) vs. 30+ min on local Mac mini M2.
+              Decoupled pipeline persists results as intermediate JSON, enabling on-demand format rendering (SRT/VTT/DOCX) without re-invoking the model.
               <br><br>
-              <span class="tech-font text-success small">> Optimized for Traditional Chinese (large-v2) & CUDA OOM mitigation.</span>
+              <span class="tech-font text-success small">> Productionized for personal use: <strong>30+ podcasts (1,500+ minutes)</strong> processed.</span>
             </p>
             
             <div class="d-flex gap-2 mt-auto">
@@ -367,7 +401,7 @@
     <h2 class="mb-4 fw-bold">Contact Me</h2>
     <p class="lead mb-4 opacity-75">Feel free to reach out for collaborations.</p>
     <p>
-      <a href="mailto:liuchungen86@gmail.com" class="btn btn-light btn-lg m-2 px-4 rounded-pill"><i class="fas fa-envelope me-2"></i> Email</a>
+      <a href="mailto:liuzhongen86@gmail.com" class="btn btn-light btn-lg m-2 px-4 rounded-pill"><i class="fas fa-envelope me-2"></i> Email</a>
       <a href="https://github.com/z0n6" target="_blank" class="btn btn-outline-light btn-lg m-2 px-4 rounded-pill"><i class="fab fa-github me-2"></i> GitHub</a>
       </p>
   </div>
@@ -377,10 +411,11 @@
 <script>
   new Typed('#typed', {
     strings: [
-      "Hi, I'm Chung En Liu.",
+      "Hi, I'm Chung-En Liu.",
       "I live in the terminal.",
-      "I automate systems.",
-      "I build AI workflows."
+      "I fine-tune LLMs.",
+      "I deploy inference at scale.",
+      "I build AI infrastructure."
     ],
     typeSpeed: 40,
     backSpeed: 30,
