@@ -5,9 +5,14 @@
 
 > **Live Website:** [https://z0n6.github.io](https://z0n6.github.io)
 
-This repository contains the source code for my personal portfolio website. It serves as a central hub for my engineering projects, research papers, and technical explorations in **System Automation**, **AI Workflows**, and **Backend Engineering**.
+This repository contains the source code for my personal portfolio website. It serves as a central hub for my engineering projects, research papers, and technical explorations in **AI model training**, **LLM inference**, and **systems**.
 
 ---
+
+## 💼 Experience
+
+* **AI Algorithm Engineer**, Phison Electronics Corp. (Nov 2026 – Present): Working on general OCR.
+* **AI Algorithm Intern**, Phison Electronics Corp. (Jun 2026 – Sep 2026): Added LoRA support for a model architecture the inference engine didn't yet support and optimized its inference speed; analyzed error types in earlier LoRA model versions, reworked data synthesis and annotation, and retrained to improve accuracy.
 
 ## 🛠️ Architecture & Tech Stack
 
@@ -44,7 +49,7 @@ A full-chain security research project leveraging ARP Spoofing and DNS Hijacking
 ## 📫 Contact
 
 Feel free to reach out for tech discussions or collaborations!
-- **Email**: liuchungen86@gmail.com
+- **Email**: liuzhongen86@gmail.com
 - **GitHub**: [@z0n6](https://github.com/z0n6)
 
 ## 📄 License
